@@ -522,7 +522,7 @@ export default function App() {
       setLoginLoading(true);
 
       const response = await fetch(
-        "https://techsoulstudio-back.onrender.com/api/user/login",
+        "https://techsoulstudio-back-3on2.onrender.com/api/user/login",
         // "http://localhost:5000/api/user/login",
         {
           method: "POST",
@@ -609,7 +609,7 @@ export default function App() {
       setSignupLoading(true);
 
       const response = await fetch(
-        "https://techsoulstudio-back.onrender.com/api/user/signup",
+        "https://techsoulstudio-back-3on2.onrender.com/api/user/signup",
         // "http://localhost:5000/api/user/signup",
         {
           method: "POST",
@@ -657,7 +657,7 @@ export default function App() {
       setForgotLoading(true);
 
       const response = await fetch(
-        "https://techsoulstudio-back.onrender.com/api/user/send-forgot-otp",
+        "https://techsoulstudio-back-3on2.onrender.com/api/user/send-forgot-otp",
         // "http://localhost:5000/api/user/send-forgot-otp",
         {
           method: "POST",
@@ -703,7 +703,7 @@ export default function App() {
       setForgotLoading(true);
 
       const response = await fetch(
-        "https://techsoulstudio-back.onrender.com/api/user/verify-forgot-otp",
+        "https://techsoulstudio-back-3on2.onrender.com/api/user/verify-forgot-otp",
         // "http://localhost:5000/api/user/verify-forgot-otp",
         {
           method: "POST",
@@ -1044,7 +1044,7 @@ export default function App() {
       const token = localStorage.getItem("userToken");
 
       const response = await fetch(
-        "https://techsoulstudio-back.onrender.com/api/product/add-product",
+        "https://techsoulstudio-back-3on2.onrender.com/api/product/add-product",
         // "http://localhost:5000/api/product/add-product",
         {
           method: "POST",
@@ -1145,7 +1145,7 @@ export default function App() {
       if (!token) return;
 
       const response = await fetch(
-        "https://techsoulstudio-back.onrender.com/api/product/my-products",
+        "https://techsoulstudio-back-3on2.onrender.com/api/product/my-products",
         // "http://localhost:5000/api/product/my-products",
         {
           method: "GET",
@@ -1360,7 +1360,7 @@ export default function App() {
       }
 
       const response = await fetch(
-        `https://techsoulstudio-back.onrender.com/api/product/update-product/${editingProduct._id}`,
+        `https://techsoulstudio-back-3on2.onrender.com/api/product/update-product/${editingProduct._id}`,
         // `http://localhost:5000/api/product/update-product/${editingProduct._id}`,
         {
           method: "PUT",
@@ -1437,7 +1437,7 @@ export default function App() {
           const token = localStorage.getItem("userToken");
 
           const response = await fetch(
-            `https://techsoulstudio-back.onrender.com/api/product/delete-product/${rowToDelete._id}`,
+            `https://techsoulstudio-back-3on2.onrender.com/api/product/delete-product/${rowToDelete._id}`,
             // `http://localhost:5000/api/product/delete-product/${rowToDelete._id}`,
             {
               method: "DELETE",
@@ -1507,7 +1507,7 @@ export default function App() {
           const token = localStorage.getItem("userToken");
 
           const response = await fetch(
-            "https://techsoulstudio-back.onrender.com/api/product/delete-all-products",
+            "https://techsoulstudio-back-3on2.onrender.com/api/product/delete-all-products",
             // "http://localhost:5000/api/product/delete-all-products",
             {
               method: "DELETE",
@@ -1836,7 +1836,7 @@ export default async function handler(req, res) {
     // Securely forwards payload to Express API or processes natively
     // const response = await axios.post('http://localhost:5000/api/sheets/append', {    // For local testing
     
-    const response = await axios.post('https://techsoulstudio-back.onrender.com/api/sheets/append', {
+    const response = await axios.post('https://techsoulstudio-back-3on2.onrender.com/api/sheets/append', {
       spreadsheetId,
       rowData
     });
